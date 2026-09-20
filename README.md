@@ -6,6 +6,20 @@ Crafted with 💖 by **[Yimen](https://github.com/Yimencodehub)**.
 
 ---
 
+## 🔗 Quick Links & URLs
+
+- 🌐 **Live Demo**: [https://yimencodehub.github.io/Text-Converter/](https://yimencodehub.github.io/Text-Converter/)
+- 📂 **GitHub Repository**: [https://github.com/Yimencodehub/Text-Converter](https://github.com/Yimencodehub/Text-Converter)
+- 📥 **Clone URL**: `https://github.com/Yimencodehub/Text-Converter.git`
+- 👤 **Developer Profile**: [https://github.com/Yimencodehub](https://github.com/Yimencodehub)
+
+```bash
+# Clone this repository
+git clone https://github.com/Yimencodehub/Text-Converter.git
+```
+
+---
+
 ## ✨ Features
 
 - 🌍 **85+ Languages & Accents Support**: Natural cloud-based neural speech engine capable of reading text in Amharic, Oromo, Swahili, Arabic, English (US/UK/AU/IN/CA/ZA), Spanish, French, German, Chinese, Hindi, Japanese, and 70+ other languages!
@@ -42,4 +56,5 @@ No installation or build steps required! Pure HTML5, CSS3, and Vanilla JavaScrip
 
 ## 👤 Author
 
-- **GitHub**: [@Yimencodehub](https://github.com/Yimencodehub)
+- **Yimen** - [@Yimencodehub](https://github.com/Yimencodehub)
+- **Project Link**: [https://github.com/Yimencodehub/Text-Converter](https://github.com/Yimencodehub/Text-Converter)
