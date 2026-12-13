@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Voice AI Studio",
+  "description": "Professional Multilingual Voice AI Studio for Text-to-Speech, Speech-to-Text, Voice Translation, Voice Cloning, and Voiceover Projects.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
